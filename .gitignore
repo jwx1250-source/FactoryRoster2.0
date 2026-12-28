@@ -6,3 +6,8 @@ node_modules
 *.tsbuildinfo
 .DS_Store
 .vercel
+
+# Local supplier spreadsheets (may contain raw contact data)
+*.xlsx
+*.xls
+*.csv
